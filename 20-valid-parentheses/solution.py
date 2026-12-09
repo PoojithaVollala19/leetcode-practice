@@ -1,4 +1,4 @@
-// 179 ms | 12.6 MB
+// 179 ms | 12.3 MB
 class Solution(object):
     def isValid(self, s):
         lens= -1
