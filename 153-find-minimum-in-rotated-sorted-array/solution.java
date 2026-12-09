@@ -1,8 +1,7 @@
-// 0 ms | 42.4 MB
+// 0 ms | 42.2 MB
 class Solution {
     public int findMin(int[] nums) {
         int left=0,right=nums.length-1;
-        int min=9999;
         while(left<right)
         {
             int mid=left+(right-left)/2;
