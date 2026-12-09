@@ -1,4 +1,4 @@
-// 5 ms | 42.6 MB
+// 4 ms | 42.7 MB
 class Solution {
     public String removeOuterParentheses(String s) {
 
@@ -9,23 +9,12 @@ class Solution {
 
             char ch = s.charAt(i);
 
-            if(ch=='(')
-            {
-            count++;
-            if(count>1)
+            if(ch=='('&&count++>=1)
             result.append(ch);
-
-            }
-            else
-            {
-            count--;
-            if(count>=1)
+            else if(ch==')'&&--count>=1)
             result.append(ch);
             
             }
-            
-
-        }
 
         return result.toString();
     }
