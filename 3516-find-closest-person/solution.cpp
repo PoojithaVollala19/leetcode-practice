@@ -1,4 +1,4 @@
-// 1 ms | 8.7 MB
+// 0 ms | 8.7 MB
 class Solution {
 public:
     int findClosest(int x, int y, int z) {
