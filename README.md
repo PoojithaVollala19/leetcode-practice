@@ -5,6 +5,7 @@ Solved: 14 (Easy: 8, Medium: 6, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
+| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-10 |
 | 1523 | [Count Odd Numbers in an Interval Range](1523-count-odd-numbers-in-an-interval-range/) | Easy | 2026-12-10 |
 | 448 | [Find All Numbers Disappeared in an Array](448-find-all-numbers-disappeared-in-an-array/) | Easy | 2026-12-10 |
 | 3516 | [Find Closest Person](3516-find-closest-person/) | Easy | 2026-12-10 |
@@ -18,5 +19,4 @@ Solved: 14 (Easy: 8, Medium: 6, Hard: 0)
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-10 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-10 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-10 |
-| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-10 |
 <!-- LEETHUB:TABLE:END -->
