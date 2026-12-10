@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 11 (Easy: 7, Medium: 4, Hard: 0)
+Solved: 12 (Easy: 7, Medium: 5, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -16,4 +16,5 @@ Solved: 11 (Easy: 7, Medium: 4, Hard: 0)
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-10 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-10 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-10 |
+| 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-10 |
 <!-- LEETHUB:TABLE:END -->
