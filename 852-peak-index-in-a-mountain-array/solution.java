@@ -1,4 +1,4 @@
-// 0 ms | 80 MB
+// 0 ms | 79.5 MB
 class Solution {
     public int peakIndexInMountainArray(int[] arr) {
         int left=0,right=arr.length-1;
@@ -11,6 +11,6 @@ class Solution {
             else
             right=mid;
         }
-        return left;
+        return right;
     }
 }
