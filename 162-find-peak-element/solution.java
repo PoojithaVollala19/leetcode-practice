@@ -1,4 +1,4 @@
-// 0 ms | 43.8 MB
+// 0 ms | 43.4 MB
 class Solution {
     public int findPeakElement(int[] nums) {
         int left=0,right=nums.length-1;
