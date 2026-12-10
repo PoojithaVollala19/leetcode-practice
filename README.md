@@ -10,10 +10,10 @@ Solved: 11 (Easy: 7, Medium: 4, Hard: 0)
 | 3516 | [Find Closest Person](3516-find-closest-person/) | Easy | 2026-12-10 |
 | 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-10 |
 | 221 | [Maximal Square](221-maximal-square/) | Medium | 2026-12-10 |
+| 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-10 |
 | 66 | [Plus One](66-plus-one/) | Easy | 2026-12-10 |
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-10 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-10 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-10 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-10 |
-| 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-10 |
 <!-- LEETHUB:TABLE:END -->
