@@ -18,7 +18,7 @@ Solved: 16 (Easy: 9, Medium: 7, Hard: 0)
 | 66 | [Plus One](66-plus-one/) | Easy | 2026-12-11 |
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-11 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-11 |
+| 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-11 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-11 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-11 |
-| 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-11 |
 <!-- LEETHUB:TABLE:END -->
