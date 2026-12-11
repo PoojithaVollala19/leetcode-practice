@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 15 (Easy: 8, Medium: 7, Hard: 0)
+Solved: 16 (Easy: 9, Medium: 7, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -13,11 +13,12 @@ Solved: 15 (Easy: 8, Medium: 7, Hard: 0)
 | 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-11 |
 | 221 | [Maximal Square](221-maximal-square/) | Medium | 2026-12-11 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-12-11 |
+| 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-11 |
 | 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-11 |
 | 66 | [Plus One](66-plus-one/) | Easy | 2026-12-11 |
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-11 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-11 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-11 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-11 |
-| 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-11 |
+| 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-11 |
 <!-- LEETHUB:TABLE:END -->
