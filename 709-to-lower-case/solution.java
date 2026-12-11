@@ -1,13 +1,14 @@
-// 1 ms | 42.1 MB
+// 1 ms | 42.7 MB
 class Solution {
     public String toLowerCase(String s) {
         StringBuilder s1=new StringBuilder();
         for(int i=0;i<s.length();i++)
         {
-            if(s.charAt(i)>='A'&&s.charAt(i)<='Z')
-            s1.append((char)(s.charAt(i)+('a'-'A')));
+            char c=s.charAt(i);
+            if(c>='A'&&c<='Z')
+            s1.append((char)(c+('a'-'A')));
             else
-            s1.append(s.charAt(i));
+            s1.append(c);
         }
         return s1.toString();
     }
