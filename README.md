@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 16 (Easy: 9, Medium: 7, Hard: 0)
+Solved: 17 (Easy: 10, Medium: 7, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -21,4 +21,5 @@ Solved: 16 (Easy: 9, Medium: 7, Hard: 0)
 | 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-11 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-11 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-11 |
+| 1050 | [Actors and Directors Who Cooperated At Least Three Times](1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy | 2026-12-11 |
 <!-- LEETHUB:TABLE:END -->
