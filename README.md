@@ -21,7 +21,7 @@ Solved: 19 (Easy: 12, Medium: 7, Hard: 0)
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-12 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-12 |
 | 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-12 |
+| 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-12 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-12 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-12 |
-| 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-12 |
 <!-- LEETHUB:TABLE:END -->
