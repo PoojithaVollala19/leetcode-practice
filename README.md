@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 18 (Easy: 11, Medium: 7, Hard: 0)
+Solved: 19 (Easy: 12, Medium: 7, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -17,10 +17,11 @@ Solved: 18 (Easy: 11, Medium: 7, Hard: 0)
 | 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-12 |
 | 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-12 |
 | 66 | [Plus One](66-plus-one/) | Easy | 2026-12-12 |
+| 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i/) | Easy | 2026-12-12 |
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-12 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-12 |
 | 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-12 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-12 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-12 |
-| 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i/) | Easy | 2026-12-12 |
+| 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-12 |
 <!-- LEETHUB:TABLE:END -->
