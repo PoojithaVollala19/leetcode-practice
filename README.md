@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 19 (Easy: 12, Medium: 7, Hard: 0)
+Solved: 20 (Easy: 13, Medium: 7, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -24,4 +24,5 @@ Solved: 19 (Easy: 12, Medium: 7, Hard: 0)
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-12 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-12 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-12 |
+| 577 | [Employee Bonus](577-employee-bonus/) | Easy | 2026-12-12 |
 <!-- LEETHUB:TABLE:END -->
