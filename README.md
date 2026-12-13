@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 27 (Easy: 18, Medium: 9, Hard: 0)
+Solved: 28 (Easy: 19, Medium: 9, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -29,7 +29,8 @@ Solved: 27 (Easy: 18, Medium: 9, Hard: 0)
 | 59 | [Spiral Matrix II](59-spiral-matrix-ii/) | Medium | 2026-12-13 |
 | 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-13 |
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-13 |
+| 610 | [Triangle Judgement](610-triangle-judgement/) | Easy | 2026-12-13 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-13 |
-| 610 | [Triangle Judgement](610-triangle-judgement/) | Easy | 2026-12-13 |
+| 1075 | [Project Employees I](1075-project-employees-i/) | Easy | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
