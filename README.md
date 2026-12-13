@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 24 (Easy: 15, Medium: 9, Hard: 0)
+Solved: 25 (Easy: 16, Medium: 9, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -29,4 +29,5 @@ Solved: 24 (Easy: 15, Medium: 9, Hard: 0)
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-13 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-13 |
+| 584 | [Find Customer Referee](584-find-customer-referee/) | Easy | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
