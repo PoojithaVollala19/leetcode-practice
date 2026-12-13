@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 21 (Easy: 14, Medium: 7, Hard: 0)
+Solved: 22 (Easy: 14, Medium: 8, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -16,6 +16,7 @@ Solved: 21 (Easy: 14, Medium: 7, Hard: 0)
 | 221 | [Maximal Square](221-maximal-square/) | Medium | 2026-12-13 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-12-13 |
 | 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-13 |
+| 620 | [Not Boring Movies](620-not-boring-movies/) | Easy | 2026-12-13 |
 | 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-13 |
 | 66 | [Plus One](66-plus-one/) | Easy | 2026-12-13 |
 | 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i/) | Easy | 2026-12-13 |
@@ -25,5 +26,5 @@ Solved: 21 (Easy: 14, Medium: 7, Hard: 0)
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-13 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-13 |
-| 620 | [Not Boring Movies](620-not-boring-movies/) | Easy | 2026-12-13 |
+| 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
