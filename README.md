@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 25 (Easy: 16, Medium: 9, Hard: 0)
+Solved: 26 (Easy: 17, Medium: 9, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -11,6 +11,7 @@ Solved: 25 (Easy: 16, Medium: 9, Hard: 0)
 | 577 | [Employee Bonus](577-employee-bonus/) | Easy | 2026-12-13 |
 | 448 | [Find All Numbers Disappeared in an Array](448-find-all-numbers-disappeared-in-an-array/) | Easy | 2026-12-13 |
 | 3516 | [Find Closest Person](3516-find-closest-person/) | Easy | 2026-12-13 |
+| 584 | [Find Customer Referee](584-find-customer-referee/) | Easy | 2026-12-13 |
 | 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-13 |
 | 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-13 |
 | 511 | [Game Play Analysis I](511-game-play-analysis-i/) | Easy | 2026-12-13 |
@@ -29,5 +30,5 @@ Solved: 25 (Easy: 16, Medium: 9, Hard: 0)
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-13 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-13 |
-| 584 | [Find Customer Referee](584-find-customer-referee/) | Easy | 2026-12-13 |
+| 607 | [Sales Person](607-sales-person/) | Easy | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
