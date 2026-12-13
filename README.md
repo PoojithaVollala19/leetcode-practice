@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 22 (Easy: 14, Medium: 8, Hard: 0)
+Solved: 23 (Easy: 14, Medium: 9, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -27,4 +27,5 @@ Solved: 22 (Easy: 14, Medium: 8, Hard: 0)
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-13 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-13 |
+| 59 | [Spiral Matrix II](59-spiral-matrix-ii/) | Medium | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
