@@ -1,4 +1,4 @@
-// 0 ms | 42.6 MB
+// 0 ms | 42.7 MB
 
 class Solution {
     public List<Integer> spiralOrder(int[][] matrix) {
@@ -11,28 +11,20 @@ class Solution {
         int right = matrix[0].length - 1;
 
         while(top <= bottom && left <= right) {
-
-            // Left to Right
             for(int i = left; i <= right; i++) {
                 ans.add(matrix[top][i]);
             }
             top++;
-
-            // Top to Bottom
             for(int i = top; i <= bottom; i++) {
                 ans.add(matrix[i][right]);
             }
             right--;
-
-            // Right to Left
             if(top <= bottom) {
                 for(int i = right; i >= left; i--) {
                     ans.add(matrix[bottom][i]);
                 }
                 bottom--;
             }
-
-            // Bottom to Top
             if(left <= right) {
                 for(int i = bottom; i >= top; i--) {
                     ans.add(matrix[i][left]);
@@ -40,7 +32,6 @@ class Solution {
                 left++;
             }
         }
-
         return ans;
     }
 }
