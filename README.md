@@ -22,9 +22,9 @@ Solved: 22 (Easy: 14, Medium: 8, Hard: 0)
 | 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i/) | Easy | 2026-12-13 |
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-13 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-13 |
+| 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-13 |
 | 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-13 |
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-13 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-13 |
-| 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
