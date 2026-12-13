@@ -13,6 +13,7 @@ Solved: 24 (Easy: 15, Medium: 9, Hard: 0)
 | 3516 | [Find Closest Person](3516-find-closest-person/) | Easy | 2026-12-13 |
 | 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-13 |
 | 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-13 |
+| 511 | [Game Play Analysis I](511-game-play-analysis-i/) | Easy | 2026-12-13 |
 | 221 | [Maximal Square](221-maximal-square/) | Medium | 2026-12-13 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-12-13 |
 | 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-13 |
@@ -28,5 +29,4 @@ Solved: 24 (Easy: 15, Medium: 9, Hard: 0)
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-13 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-13 |
-| 511 | [Game Play Analysis I](511-game-play-analysis-i/) | Easy | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
