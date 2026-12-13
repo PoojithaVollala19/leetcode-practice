@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 23 (Easy: 14, Medium: 9, Hard: 0)
+Solved: 24 (Easy: 15, Medium: 9, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -23,9 +23,10 @@ Solved: 23 (Easy: 14, Medium: 9, Hard: 0)
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-13 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-13 |
 | 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-13 |
+| 59 | [Spiral Matrix II](59-spiral-matrix-ii/) | Medium | 2026-12-13 |
 | 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-13 |
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-13 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-13 |
-| 59 | [Spiral Matrix II](59-spiral-matrix-ii/) | Medium | 2026-12-13 |
+| 511 | [Game Play Analysis I](511-game-play-analysis-i/) | Easy | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
