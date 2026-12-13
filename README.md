@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 28 (Easy: 19, Medium: 9, Hard: 0)
+Solved: 29 (Easy: 20, Medium: 9, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -22,6 +22,7 @@ Solved: 28 (Easy: 19, Medium: 9, Hard: 0)
 | 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-13 |
 | 66 | [Plus One](66-plus-one/) | Easy | 2026-12-13 |
 | 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i/) | Easy | 2026-12-13 |
+| 1075 | [Project Employees I](1075-project-employees-i/) | Easy | 2026-12-13 |
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-13 |
 | 607 | [Sales Person](607-sales-person/) | Easy | 2026-12-13 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-13 |
@@ -32,5 +33,5 @@ Solved: 28 (Easy: 19, Medium: 9, Hard: 0)
 | 610 | [Triangle Judgement](610-triangle-judgement/) | Easy | 2026-12-13 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-13 |
-| 1075 | [Project Employees I](1075-project-employees-i/) | Easy | 2026-12-13 |
+| 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
