@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 29 (Easy: 20, Medium: 9, Hard: 0)
+Solved: 30 (Easy: 21, Medium: 9, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -32,6 +32,7 @@ Solved: 29 (Easy: 20, Medium: 9, Hard: 0)
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-13 |
 | 610 | [Triangle Judgement](610-triangle-judgement/) | Easy | 2026-12-13 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-13 |
-| 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-13 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-13 |
+| 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-13 |
+| 3436 | [Find Valid Emails](3436-find-valid-emails/) | Easy | 2026-12-13 |
 <!-- LEETHUB:TABLE:END -->
