@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 31 (Easy: 22, Medium: 9, Hard: 0)
+Solved: 32 (Easy: 23, Medium: 9, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -36,4 +36,5 @@ Solved: 31 (Easy: 22, Medium: 9, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-14 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-14 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-14 |
+| 118 | [Pascal's Triangle](118-pascals-triangle/) | Easy | 2026-12-14 |
 <!-- LEETHUB:TABLE:END -->
