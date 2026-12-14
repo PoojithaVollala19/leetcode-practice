@@ -1,18 +1,19 @@
-// 1 ms | 44 MB
+// 0 ms | 44.6 MB
 class Solution {
     public int findKthPositive(int[] arr, int k) {
-        int i = 0, j = 1, c = 0;
+        int l = 0, r = arr.length - 1;
 
-        while (c < k) {
-            if (i < arr.length && arr[i] == j) {
-                i++;
-            } else {
-                c++;
-                if (c == k)
-                    return j;
-            }
-            j++;
+        while (l <= r) {
+            int mid = l + (r - l) / 2;
+
+            int missing = arr[mid] - (mid + 1);
+
+            if (missing < k)
+                l = mid + 1;
+            else
+                r = mid - 1;
         }
-        return -1;
+
+        return l + k;
     }
 }
