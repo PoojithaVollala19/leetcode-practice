@@ -16,6 +16,7 @@ Solved: 31 (Easy: 22, Medium: 9, Hard: 0)
 | 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-14 |
 | 3436 | [Find Valid Emails](3436-find-valid-emails/) | Easy | 2026-12-14 |
 | 511 | [Game Play Analysis I](511-game-play-analysis-i/) | Easy | 2026-12-14 |
+| 1539 | [Kth Missing Positive Number](1539-kth-missing-positive-number/) | Easy | 2026-12-14 |
 | 221 | [Maximal Square](221-maximal-square/) | Medium | 2026-12-14 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-12-14 |
 | 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-14 |
@@ -35,5 +36,4 @@ Solved: 31 (Easy: 22, Medium: 9, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-14 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-14 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-14 |
-| 1539 | [Kth Missing Positive Number](1539-kth-missing-positive-number/) | Easy | 2026-12-14 |
 <!-- LEETHUB:TABLE:END -->
