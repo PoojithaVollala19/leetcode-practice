@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 35 (Easy: 24, Medium: 10, Hard: 0)
+Solved: 35 (Easy: 25, Medium: 10, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -28,6 +28,7 @@ Solved: 35 (Easy: 24, Medium: 10, Hard: 0)
 | 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i/) | Easy | 2026-12-15 |
 | 1075 | [Project Employees I](1075-project-employees-i/) | Easy | 2026-12-15 |
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-15 |
+| 27 | [Remove Element](27-remove-element/) | Easy | 2026-12-15 |
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-15 |
 | 607 | [Sales Person](607-sales-person/) | Easy | 2026-12-15 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-15 |
@@ -39,5 +40,4 @@ Solved: 35 (Easy: 24, Medium: 10, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-15 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-15 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-15 |
-|  | [remove-element](remove-element/) | Unknown | 2026-12-15 |
 <!-- LEETHUB:TABLE:END -->
