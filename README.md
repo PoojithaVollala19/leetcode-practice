@@ -1,11 +1,12 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 33 (Easy: 23, Medium: 10, Hard: 0)
+Solved: 34 (Easy: 24, Medium: 10, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
 | 1050 | [Actors and Directors Who Cooperated At Least Three Times](1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy | 2026-12-15 |
+| 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-12-15 |
 | 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-15 |
 | 1523 | [Count Odd Numbers in an Interval Range](1523-count-odd-numbers-in-an-interval-range/) | Easy | 2026-12-15 |
 | 577 | [Employee Bonus](577-employee-bonus/) | Easy | 2026-12-15 |
@@ -37,5 +38,5 @@ Solved: 33 (Easy: 23, Medium: 10, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-15 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-15 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-15 |
-| 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-12-15 |
+| 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-15 |
 <!-- LEETHUB:TABLE:END -->
