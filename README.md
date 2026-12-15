@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 35 (Easy: 25, Medium: 10, Hard: 0)
+Solved: 36 (Easy: 25, Medium: 10, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -40,4 +40,5 @@ Solved: 35 (Easy: 25, Medium: 10, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-15 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-15 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-15 |
+|  | [search-insert-position](search-insert-position/) | Unknown | 2026-12-15 |
 <!-- LEETHUB:TABLE:END -->
