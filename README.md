@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 37 (Easy: 25, Medium: 10, Hard: 0)
+Solved: 37 (Easy: 26, Medium: 10, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -23,6 +23,7 @@ Solved: 37 (Easy: 25, Medium: 10, Hard: 0)
 | 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-15 |
 | 620 | [Not Boring Movies](620-not-boring-movies/) | Easy | 2026-12-15 |
 | 118 | [Pascal's Triangle](118-pascals-triangle/) | Easy | 2026-12-15 |
+| 119 | [Pascal's Triangle II](119-pascals-triangle-ii/) | Easy | 2026-12-15 |
 | 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-15 |
 | 66 | [Plus One](66-plus-one/) | Easy | 2026-12-15 |
 | 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i/) | Easy | 2026-12-15 |
@@ -41,5 +42,4 @@ Solved: 37 (Easy: 25, Medium: 10, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-15 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-15 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-15 |
-|  | [pascals-triangle-ii](pascals-triangle-ii/) | Unknown | 2026-12-15 |
 <!-- LEETHUB:TABLE:END -->
