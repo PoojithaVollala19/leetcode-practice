@@ -1,4 +1,4 @@
-// 17 ms | 42.9 MB
+// 16 ms | 42.5 MB
 class Solution {
     public String longestPalindrome(String s) {
         // int l=0,r=s.length()-1;
