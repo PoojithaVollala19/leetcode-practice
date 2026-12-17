@@ -18,6 +18,7 @@ Solved: 39 (Easy: 26, Medium: 12, Hard: 0)
 | 3436 | [Find Valid Emails](3436-find-valid-emails/) | Easy | 2026-12-17 |
 | 511 | [Game Play Analysis I](511-game-play-analysis-i/) | Easy | 2026-12-17 |
 | 1539 | [Kth Missing Positive Number](1539-kth-missing-positive-number/) | Easy | 2026-12-17 |
+| 5 | [Longest Palindromic Substring](5-longest-palindromic-substring/) | Medium | 2026-12-17 |
 | 221 | [Maximal Square](221-maximal-square/) | Medium | 2026-12-17 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-12-17 |
 | 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-17 |
@@ -43,5 +44,4 @@ Solved: 39 (Easy: 26, Medium: 12, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-17 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-17 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-17 |
-| 5 | [Longest Palindromic Substring](5-longest-palindromic-substring/) | Medium | 2026-12-17 |
 <!-- LEETHUB:TABLE:END -->
