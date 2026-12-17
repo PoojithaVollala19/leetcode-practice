@@ -1,15 +1,6 @@
-// 16 ms | 42.5 MB
+// 16 ms | 43.1 MB
 class Solution {
     public String longestPalindrome(String s) {
-        // int l=0,r=s.length()-1;
-        // while(l<=r){
-        //     if(s.charAt(l)!=s.charAt(r))
-        //     {
-        //     l++; r--;}
-        // }
-        // for(int i=l;i<=right;i++)
-        
-        // return r-l;
         int n=s.length(),start=0,maxlen=0;
         for(int i=0;i<n;i++)
         {
