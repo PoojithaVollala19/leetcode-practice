@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 40 (Easy: 27, Medium: 12, Hard: 0)
+Solved: 41 (Easy: 28, Medium: 12, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -25,6 +25,7 @@ Solved: 40 (Easy: 27, Medium: 12, Hard: 0)
 | 620 | [Not Boring Movies](620-not-boring-movies/) | Easy | 2026-12-18 |
 | 118 | [Pascal's Triangle](118-pascals-triangle/) | Easy | 2026-12-18 |
 | 119 | [Pascal's Triangle II](119-pascals-triangle-ii/) | Easy | 2026-12-18 |
+| 1527 | [Patients With a Condition](1527-patients-with-a-condition/) | Easy | 2026-12-18 |
 | 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-18 |
 | 66 | [Plus One](66-plus-one/) | Easy | 2026-12-18 |
 | 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i/) | Easy | 2026-12-18 |
@@ -44,5 +45,5 @@ Solved: 40 (Easy: 27, Medium: 12, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-18 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-18 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-18 |
-| 1527 | [Patients With a Condition](1527-patients-with-a-condition/) | Easy | 2026-12-18 |
+| 1661 | [Average Time of Process per Machine](1661-average-time-of-process-per-machine/) | Easy | 2026-12-18 |
 <!-- LEETHUB:TABLE:END -->
