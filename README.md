@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 43 (Easy: 29, Medium: 13, Hard: 0)
+Solved: 44 (Easy: 29, Medium: 14, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -37,6 +37,7 @@ Solved: 43 (Easy: 29, Medium: 13, Hard: 0)
 | 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-20 |
 | 48 | [Rotate Image](48-rotate-image/) | Medium | 2026-12-20 |
 | 607 | [Sales Person](607-sales-person/) | Easy | 2026-12-20 |
+| 74 | [Search a 2D Matrix](74-search-a-2d-matrix/) | Medium | 2026-12-20 |
 | 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-20 |
 |  | [search-insert-position](search-insert-position/) | Unknown | 2026-12-20 |
 | 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-20 |
@@ -47,5 +48,5 @@ Solved: 43 (Easy: 29, Medium: 13, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-20 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-20 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-20 |
-| 74 | [Search a 2D Matrix](74-search-a-2d-matrix/) | Medium | 2026-12-20 |
+| 442 | [Find All Duplicates in an Array](442-find-all-duplicates-in-an-array/) | Medium | 2026-12-20 |
 <!-- LEETHUB:TABLE:END -->
