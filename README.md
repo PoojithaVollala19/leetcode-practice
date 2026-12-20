@@ -11,6 +11,7 @@ Solved: 44 (Easy: 29, Medium: 14, Hard: 0)
 | 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-20 |
 | 1523 | [Count Odd Numbers in an Interval Range](1523-count-odd-numbers-in-an-interval-range/) | Easy | 2026-12-20 |
 | 577 | [Employee Bonus](577-employee-bonus/) | Easy | 2026-12-20 |
+| 442 | [Find All Duplicates in an Array](442-find-all-duplicates-in-an-array/) | Medium | 2026-12-20 |
 | 448 | [Find All Numbers Disappeared in an Array](448-find-all-numbers-disappeared-in-an-array/) | Easy | 2026-12-20 |
 | 3570 | [Find Books with No Available Copies](3570-find-books-with-no-available-copies/) | Easy | 2026-12-20 |
 | 3516 | [Find Closest Person](3516-find-closest-person/) | Easy | 2026-12-20 |
@@ -48,5 +49,4 @@ Solved: 44 (Easy: 29, Medium: 14, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-20 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-20 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-20 |
-| 442 | [Find All Duplicates in an Array](442-find-all-duplicates-in-an-array/) | Medium | 2026-12-20 |
 <!-- LEETHUB:TABLE:END -->
