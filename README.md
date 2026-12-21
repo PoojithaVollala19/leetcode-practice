@@ -43,11 +43,11 @@ Solved: 45 (Easy: 30, Medium: 14, Hard: 0)
 |  | [search-insert-position](search-insert-position/) | Unknown | 2026-12-21 |
 | 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-21 |
 | 59 | [Spiral Matrix II](59-spiral-matrix-ii/) | Medium | 2026-12-21 |
+| 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-21 |
 | 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-21 |
 | 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-21 |
 | 610 | [Triangle Judgement](610-triangle-judgement/) | Easy | 2026-12-21 |
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-21 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-21 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-21 |
-| 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-21 |
 <!-- LEETHUB:TABLE:END -->
