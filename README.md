@@ -26,6 +26,7 @@ Solved: 48 (Easy: 33, Medium: 14, Hard: 0)
 | 221 | [Maximal Square](221-maximal-square/) | Medium | 2026-12-22 |
 | 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-12-22 |
 | 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-22 |
+| 268 | [Missing Number](268-missing-number/) | Easy | 2026-12-22 |
 | 283 | [Move Zeroes](283-move-zeroes/) | Easy | 2026-12-22 |
 | 620 | [Not Boring Movies](620-not-boring-movies/) | Easy | 2026-12-22 |
 | 118 | [Pascal's Triangle](118-pascals-triangle/) | Easy | 2026-12-22 |
@@ -52,5 +53,4 @@ Solved: 48 (Easy: 33, Medium: 14, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-22 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-22 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-22 |
-| 268 | [Missing Number](268-missing-number/) | Easy | 2026-12-22 |
 <!-- LEETHUB:TABLE:END -->
