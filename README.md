@@ -1,53 +1,54 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 45 (Easy: 30, Medium: 14, Hard: 0)
+Solved: 46 (Easy: 31, Medium: 14, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
-| 1050 | [Actors and Directors Who Cooperated At Least Three Times](1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy | 2026-12-21 |
-| 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-12-21 |
-| 1661 | [Average Time of Process per Machine](1661-average-time-of-process-per-machine/) | Easy | 2026-12-21 |
-| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-21 |
-| 1523 | [Count Odd Numbers in an Interval Range](1523-count-odd-numbers-in-an-interval-range/) | Easy | 2026-12-21 |
-| 577 | [Employee Bonus](577-employee-bonus/) | Easy | 2026-12-21 |
-| 442 | [Find All Duplicates in an Array](442-find-all-duplicates-in-an-array/) | Medium | 2026-12-21 |
-| 448 | [Find All Numbers Disappeared in an Array](448-find-all-numbers-disappeared-in-an-array/) | Easy | 2026-12-21 |
-| 3570 | [Find Books with No Available Copies](3570-find-books-with-no-available-copies/) | Easy | 2026-12-21 |
-| 3516 | [Find Closest Person](3516-find-closest-person/) | Easy | 2026-12-21 |
-| 584 | [Find Customer Referee](584-find-customer-referee/) | Easy | 2026-12-21 |
-| 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-21 |
-| 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-21 |
-| 3436 | [Find Valid Emails](3436-find-valid-emails/) | Easy | 2026-12-21 |
-| 511 | [Game Play Analysis I](511-game-play-analysis-i/) | Easy | 2026-12-21 |
-| 1539 | [Kth Missing Positive Number](1539-kth-missing-positive-number/) | Easy | 2026-12-21 |
-| 5 | [Longest Palindromic Substring](5-longest-palindromic-substring/) | Medium | 2026-12-21 |
-| 221 | [Maximal Square](221-maximal-square/) | Medium | 2026-12-21 |
-| 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-12-21 |
-| 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-21 |
-| 620 | [Not Boring Movies](620-not-boring-movies/) | Easy | 2026-12-21 |
-| 118 | [Pascal's Triangle](118-pascals-triangle/) | Easy | 2026-12-21 |
-| 119 | [Pascal's Triangle II](119-pascals-triangle-ii/) | Easy | 2026-12-21 |
-| 1527 | [Patients With a Condition](1527-patients-with-a-condition/) | Easy | 2026-12-21 |
-| 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-21 |
-| 66 | [Plus One](66-plus-one/) | Easy | 2026-12-21 |
-| 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i/) | Easy | 2026-12-21 |
-| 1075 | [Project Employees I](1075-project-employees-i/) | Easy | 2026-12-21 |
-| 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-21 |
-| 27 | [Remove Element](27-remove-element/) | Easy | 2026-12-21 |
-| 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-21 |
-| 48 | [Rotate Image](48-rotate-image/) | Medium | 2026-12-21 |
-| 607 | [Sales Person](607-sales-person/) | Easy | 2026-12-21 |
-| 74 | [Search a 2D Matrix](74-search-a-2d-matrix/) | Medium | 2026-12-21 |
-| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-21 |
-|  | [search-insert-position](search-insert-position/) | Unknown | 2026-12-21 |
-| 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-21 |
-| 59 | [Spiral Matrix II](59-spiral-matrix-ii/) | Medium | 2026-12-21 |
-| 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-21 |
-| 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-21 |
-| 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-21 |
-| 610 | [Triangle Judgement](610-triangle-judgement/) | Easy | 2026-12-21 |
-| 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-21 |
-| 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-21 |
-| 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-21 |
+| 1050 | [Actors and Directors Who Cooperated At Least Three Times](1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy | 2026-12-22 |
+| 2 | [Add Two Numbers](2-add-two-numbers/) | Medium | 2026-12-22 |
+| 1661 | [Average Time of Process per Machine](1661-average-time-of-process-per-machine/) | Easy | 2026-12-22 |
+| 121 | [Best Time to Buy and Sell Stock](121-best-time-to-buy-and-sell-stock/) | Easy | 2026-12-22 |
+| 1523 | [Count Odd Numbers in an Interval Range](1523-count-odd-numbers-in-an-interval-range/) | Easy | 2026-12-22 |
+| 577 | [Employee Bonus](577-employee-bonus/) | Easy | 2026-12-22 |
+| 442 | [Find All Duplicates in an Array](442-find-all-duplicates-in-an-array/) | Medium | 2026-12-22 |
+| 448 | [Find All Numbers Disappeared in an Array](448-find-all-numbers-disappeared-in-an-array/) | Easy | 2026-12-22 |
+| 3570 | [Find Books with No Available Copies](3570-find-books-with-no-available-copies/) | Easy | 2026-12-22 |
+| 3516 | [Find Closest Person](3516-find-closest-person/) | Easy | 2026-12-22 |
+| 584 | [Find Customer Referee](584-find-customer-referee/) | Easy | 2026-12-22 |
+| 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-22 |
+| 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-22 |
+| 3436 | [Find Valid Emails](3436-find-valid-emails/) | Easy | 2026-12-22 |
+| 511 | [Game Play Analysis I](511-game-play-analysis-i/) | Easy | 2026-12-22 |
+| 1539 | [Kth Missing Positive Number](1539-kth-missing-positive-number/) | Easy | 2026-12-22 |
+| 5 | [Longest Palindromic Substring](5-longest-palindromic-substring/) | Medium | 2026-12-22 |
+| 221 | [Maximal Square](221-maximal-square/) | Medium | 2026-12-22 |
+| 53 | [Maximum Subarray](53-maximum-subarray/) | Medium | 2026-12-22 |
+| 56 | [Merge Intervals](56-merge-intervals/) | Medium | 2026-12-22 |
+| 620 | [Not Boring Movies](620-not-boring-movies/) | Easy | 2026-12-22 |
+| 118 | [Pascal's Triangle](118-pascals-triangle/) | Easy | 2026-12-22 |
+| 119 | [Pascal's Triangle II](119-pascals-triangle-ii/) | Easy | 2026-12-22 |
+| 1527 | [Patients With a Condition](1527-patients-with-a-condition/) | Easy | 2026-12-22 |
+| 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-22 |
+| 66 | [Plus One](66-plus-one/) | Easy | 2026-12-22 |
+| 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i/) | Easy | 2026-12-22 |
+| 1075 | [Project Employees I](1075-project-employees-i/) | Easy | 2026-12-22 |
+| 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-22 |
+| 27 | [Remove Element](27-remove-element/) | Easy | 2026-12-22 |
+| 1021 | [Remove Outermost Parentheses](1021-remove-outermost-parentheses/) | Easy | 2026-12-22 |
+| 48 | [Rotate Image](48-rotate-image/) | Medium | 2026-12-22 |
+| 607 | [Sales Person](607-sales-person/) | Easy | 2026-12-22 |
+| 74 | [Search a 2D Matrix](74-search-a-2d-matrix/) | Medium | 2026-12-22 |
+| 33 | [Search in Rotated Sorted Array](33-search-in-rotated-sorted-array/) | Medium | 2026-12-22 |
+|  | [search-insert-position](search-insert-position/) | Unknown | 2026-12-22 |
+| 54 | [Spiral Matrix](54-spiral-matrix/) | Medium | 2026-12-22 |
+| 59 | [Spiral Matrix II](59-spiral-matrix-ii/) | Medium | 2026-12-22 |
+| 414 | [Third Maximum Number](414-third-maximum-number/) | Easy | 2026-12-22 |
+| 709 | [To Lower Case](709-to-lower-case/) | Easy | 2026-12-22 |
+| 867 | [Transpose Matrix](867-transpose-matrix/) | Easy | 2026-12-22 |
+| 610 | [Triangle Judgement](610-triangle-judgement/) | Easy | 2026-12-22 |
+| 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-22 |
+| 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-22 |
+| 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-22 |
+| 169 | [Majority Element](169-majority-element/) | Easy | 2026-12-22 |
 <!-- LEETHUB:TABLE:END -->
