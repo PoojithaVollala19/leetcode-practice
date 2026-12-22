@@ -1,4 +1,4 @@
-// 3 ms | 47.2 MB
+// 2 ms | 47.5 MB
 class Solution {
     public void moveZeroes(int[] nums) {
         int i=0;
@@ -6,10 +6,12 @@ class Solution {
         {
             if(nums[j]!=0)
             {
-                int temp=nums[i];
+                if(i!=j){
                 nums[i]=nums[j];
-                nums[j]=temp;
+                nums[j]=0;
+                }
                 i++;
+                
             }
         }
     }
