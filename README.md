@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 50 (Easy: 33, Medium: 16, Hard: 0)
+Solved: 51 (Easy: 34, Medium: 16, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -55,4 +55,5 @@ Solved: 50 (Easy: 33, Medium: 16, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-23 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-23 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-23 |
+| 3793 | [Find Users with High Token Usage](3793-find-users-with-high-token-usage/) | Easy | 2026-12-23 |
 <!-- LEETHUB:TABLE:END -->
