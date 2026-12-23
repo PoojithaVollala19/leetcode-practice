@@ -34,6 +34,7 @@ Solved: 50 (Easy: 33, Medium: 16, Hard: 0)
 | 1527 | [Patients With a Condition](1527-patients-with-a-condition/) | Easy | 2026-12-23 |
 | 852 | [Peak Index in a Mountain Array](852-peak-index-in-a-mountain-array/) | Medium | 2026-12-23 |
 | 66 | [Plus One](66-plus-one/) | Easy | 2026-12-23 |
+| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-12-23 |
 | 1068 | [Product Sales Analysis I](1068-product-sales-analysis-i/) | Easy | 2026-12-23 |
 | 1075 | [Project Employees I](1075-project-employees-i/) | Easy | 2026-12-23 |
 | 26 | [Remove Duplicates from Sorted Array](26-remove-duplicates-from-sorted-array/) | Easy | 2026-12-23 |
@@ -54,5 +55,4 @@ Solved: 50 (Easy: 33, Medium: 16, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-23 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-23 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-23 |
-| 238 | [Product of Array Except Self](238-product-of-array-except-self/) | Medium | 2026-12-23 |
 <!-- LEETHUB:TABLE:END -->
