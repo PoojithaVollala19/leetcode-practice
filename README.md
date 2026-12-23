@@ -1,7 +1,7 @@
 # Solutions
 
 <!-- LEETHUB:TABLE:START -->
-Solved: 51 (Easy: 34, Medium: 16, Hard: 0)
+Solved: 52 (Easy: 35, Medium: 16, Hard: 0)
 
 | # | Problem | Difficulty | Solved |
 |---|---|---|---|
@@ -56,4 +56,5 @@ Solved: 51 (Easy: 34, Medium: 16, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-23 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-23 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-23 |
+| 2356 | [Number of Unique Subjects Taught by Each Teacher](2356-number-of-unique-subjects-taught-by-each-teacher/) | Easy | 2026-12-23 |
 <!-- LEETHUB:TABLE:END -->
