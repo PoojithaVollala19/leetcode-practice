@@ -18,6 +18,7 @@ Solved: 51 (Easy: 34, Medium: 16, Hard: 0)
 | 584 | [Find Customer Referee](584-find-customer-referee/) | Easy | 2026-12-23 |
 | 153 | [Find Minimum in Rotated Sorted Array](153-find-minimum-in-rotated-sorted-array/) | Medium | 2026-12-23 |
 | 162 | [Find Peak Element](162-find-peak-element/) | Medium | 2026-12-23 |
+| 3793 | [Find Users with High Token Usage](3793-find-users-with-high-token-usage/) | Easy | 2026-12-23 |
 | 3436 | [Find Valid Emails](3436-find-valid-emails/) | Easy | 2026-12-23 |
 | 511 | [Game Play Analysis I](511-game-play-analysis-i/) | Easy | 2026-12-23 |
 | 1539 | [Kth Missing Positive Number](1539-kth-missing-positive-number/) | Easy | 2026-12-23 |
@@ -55,5 +56,4 @@ Solved: 51 (Easy: 34, Medium: 16, Hard: 0)
 | 1 | [Two Sum](1-two-sum/) | Easy | 2026-12-23 |
 | 1141 | [User Activity for the Past 30 Days I](1141-user-activity-for-the-past-30-days-i/) | Easy | 2026-12-23 |
 | 20 | [Valid Parentheses](20-valid-parentheses/) | Easy | 2026-12-23 |
-| 3793 | [Find Users with High Token Usage](3793-find-users-with-high-token-usage/) | Easy | 2026-12-23 |
 <!-- LEETHUB:TABLE:END -->
