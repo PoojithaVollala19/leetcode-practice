@@ -1,4 +1,4 @@
-// 2 ms | 85.6 MB
+// 2 ms | 85.3 MB
 class Solution {
     public int firstMissingPositive(int[] nums) {
         int n = nums.length;
